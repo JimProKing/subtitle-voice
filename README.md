@@ -2,6 +2,10 @@
 
 극장 스크린의 한글 외곽선 자막을 카메라로 읽어, 기기에 있는 한국어 TTS로 바로 들려주는 접근성 웹앱입니다.
 
+| 분류 | 상태 | 스택 | 바로 보기 |
+| --- | --- | --- | --- |
+| 접근성 · 웹앱 | 1차 완료 | JavaScript · Node · OCR · Web Speech | — |
+
 시작 화면은 크게, 카메라에는 아래쪽 표준 자막 칸이 있습니다. 자막은 겹치지 않게 큐로 이어서 읽습니다. 목소리는 성별·연령·사람/괴물/동물로 고릅니다. 데모용 `?` 를 누르면 빨간 글씨로 사용법이 나옵니다.
 
 영상은 브라우저 메모리에서만 처리하고 바로 버립니다. 서버로 화면을 올리지 않습니다. Railway는 웹페이지와 OCR 언어팩만 제공합니다.
@@ -61,3 +65,10 @@ npm start
 - 위/아래 화살표: 속도
 - V: 지금 목소리 변경
 - Esc: 정지
+
+---
+
+**관련 저장소** · [spatial-perception-training](https://github.com/JimProKing/spatial-perception-training) · [optical-qr-transfer](https://github.com/JimProKing/optical-qr-transfer)
+
+<sub>[JimProKing](https://github.com/JimProKing) · 이영찬 — 전체 저장소는 프로필의 프로젝트 지도에서 분야별로 볼 수 있습니다.</sub>
+<!-- jpk-footer -->
